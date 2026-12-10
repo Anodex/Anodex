@@ -71,7 +71,7 @@
     "selfsigned": "^5.5.0",
     "undici": "^6.29.0",
     "use-sync-external-store": "^1.6.0",
-    "ws": "^8.21.3",
+    "ws": "^8.23.2",
     "zustand": "^5.0.2"
   },
   "devDependencies": {
